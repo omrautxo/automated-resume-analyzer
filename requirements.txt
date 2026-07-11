@@ -1,10 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
 pdfminer.six
 python-docx
 spacy
+phonenumbers
 pandas
-fastapi
-uvicorn
-python-multipart
+nltk
 pytest
 httpx
-phonenumbers
