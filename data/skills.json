@@ -1,0 +1,246 @@
+{
+  "programming_languages": {
+    "Python": ["python"],
+    "Java": ["java"],
+    "C": ["c language"],
+    "C++": ["c++", "cpp"],
+    "C#": ["c#", "c sharp"],
+    "JavaScript": ["javascript", "js"],
+    "TypeScript": ["typescript"],
+    "SQL": ["sql"],
+    "R": ["r programming"],
+    "Go": ["golang"],
+    "PHP": ["php"],
+    "Kotlin": ["kotlin"],
+    "Swift": ["swift"]
+  },
+
+  "machine_learning": {
+    "Machine Learning": [
+      "machine learning",
+      "ml"
+    ],
+    "Deep Learning": [
+      "deep learning",
+      "dl"
+    ],
+    "Natural Language Processing": [
+      "natural language processing",
+      "nlp"
+    ],
+    "Computer Vision": [
+      "computer vision",
+      "cv"
+    ],
+    "Named Entity Recognition": [
+      "named entity recognition",
+      "ner"
+    ],
+    "TensorFlow": [
+      "tensorflow"
+    ],
+    "PyTorch": [
+      "pytorch"
+    ],
+    "Keras": [
+      "keras"
+    ],
+    "scikit-learn": [
+      "scikit-learn",
+      "scikit learn",
+      "sklearn"
+    ],
+    "spaCy": [
+      "spacy"
+    ],
+    "NLTK": [
+      "nltk"
+    ],
+    "Hugging Face": [
+      "hugging face",
+      "huggingface"
+    ],
+    "Transformers": [
+      "transformers"
+    ]
+  },
+
+  "data_analysis": {
+    "pandas": [
+      "pandas"
+    ],
+    "NumPy": [
+      "numpy"
+    ],
+    "Matplotlib": [
+      "matplotlib"
+    ],
+    "Power BI": [
+      "power bi",
+      "powerbi"
+    ],
+    "Tableau": [
+      "tableau"
+    ],
+    "Microsoft Excel": [
+      "microsoft excel",
+      "ms excel",
+      "excel"
+    ],
+    "Data Analysis": [
+      "data analysis",
+      "data analytics"
+    ],
+    "Data Visualization": [
+      "data visualization",
+      "data visualisation"
+    ]
+  },
+
+  "web_and_api": {
+    "HTML": [
+      "html"
+    ],
+    "CSS": [
+      "css"
+    ],
+    "React": [
+      "react",
+      "react.js",
+      "reactjs"
+    ],
+    "Next.js": [
+      "next.js",
+      "nextjs"
+    ],
+    "Node.js": [
+      "node.js",
+      "nodejs"
+    ],
+    "Flask": [
+      "flask"
+    ],
+    "FastAPI": [
+      "fastapi",
+      "fast api"
+    ],
+    "Django": [
+      "django"
+    ],
+    "REST API": [
+      "rest api",
+      "restful api",
+      "restful services"
+    ]
+  },
+
+  "databases": {
+    "MySQL": [
+      "mysql"
+    ],
+    "PostgreSQL": [
+      "postgresql",
+      "postgres"
+    ],
+    "SQLite": [
+      "sqlite"
+    ],
+    "MongoDB": [
+      "mongodb",
+      "mongo db"
+    ],
+    "Redis": [
+      "redis"
+    ],
+    "DynamoDB": [
+      "dynamodb",
+      "dynamo db"
+    ],
+    "Supabase": [
+      "supabase"
+    ]
+  },
+
+  "cloud_and_devops": {
+    "AWS": [
+      "aws",
+      "amazon web services"
+    ],
+    "Azure": [
+      "azure",
+      "microsoft azure"
+    ],
+    "Google Cloud": [
+      "google cloud",
+      "gcp"
+    ],
+    "Docker": [
+      "docker"
+    ],
+    "Kubernetes": [
+      "kubernetes",
+      "k8s"
+    ],
+    "Git": [
+      "git"
+    ],
+    "GitHub": [
+      "github"
+    ],
+    "CI/CD": [
+      "ci/cd",
+      "continuous integration",
+      "continuous deployment"
+    ]
+  },
+
+  "nlp_and_text": {
+    "Regular Expressions": [
+      "regular expressions",
+      "regex",
+      "regexp"
+    ],
+    "Text Preprocessing": [
+      "text preprocessing",
+      "text cleaning"
+    ],
+    "Tokenization": [
+      "tokenization",
+      "tokenisation"
+    ],
+    "Lemmatization": [
+      "lemmatization",
+      "lemmatisation"
+    ],
+    "Information Extraction": [
+      "information extraction"
+    ]
+  },
+
+  "soft_skills": {
+    "Communication": [
+      "communication",
+      "communication skills"
+    ],
+    "Leadership": [
+      "leadership"
+    ],
+    "Teamwork": [
+      "teamwork",
+      "team work"
+    ],
+    "Problem Solving": [
+      "problem solving",
+      "problem-solving"
+    ],
+    "Critical Thinking": [
+      "critical thinking"
+    ],
+    "Time Management": [
+      "time management"
+    ],
+    "Project Management": [
+      "project management"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+pdfminer.six
+python-docx
+spacy
+pandas
+fastapi
+uvicorn
+python-multipart
+pytest
+httpx
+phonenumbers

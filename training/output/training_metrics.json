@@ -1,0 +1,249 @@
+{
+    "base_model": "en_core_web_sm",
+    "epochs": 30,
+    "dropout": 0.25,
+    "best_validation_metrics": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "per_type": {
+            "CANDIDATE_NAME": {
+                "p": 1.0,
+                "r": 1.0,
+                "f": 1.0
+            },
+            "JOB_TITLE": {
+                "p": 1.0,
+                "r": 1.0,
+                "f": 1.0
+            },
+            "COMPANY": {
+                "p": 1.0,
+                "r": 1.0,
+                "f": 1.0
+            },
+            "UNIVERSITY": {
+                "p": 1.0,
+                "r": 1.0,
+                "f": 1.0
+            },
+            "DEGREE": {
+                "p": 1.0,
+                "r": 1.0,
+                "f": 1.0
+            }
+        }
+    },
+    "history": [
+        {
+            "epoch": 1,
+            "ner_loss": 999.4796142578125,
+            "precision": 0.14285714285714285,
+            "recall": 0.01694915254237288,
+            "f1": 0.030303030303030297
+        },
+        {
+            "epoch": 2,
+            "ner_loss": 1237.5994873046875,
+            "precision": 0.5087719298245614,
+            "recall": 0.4915254237288136,
+            "f1": 0.5
+        },
+        {
+            "epoch": 3,
+            "ner_loss": 878.3236083984375,
+            "precision": 0.7111111111111111,
+            "recall": 0.7231638418079096,
+            "f1": 0.7170868347338935
+        },
+        {
+            "epoch": 4,
+            "ner_loss": 497.3638610839844,
+            "precision": 0.9294117647058824,
+            "recall": 0.8926553672316384,
+            "f1": 0.9106628242074928
+        },
+        {
+            "epoch": 5,
+            "ner_loss": 93.15593719482422,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 6,
+            "ner_loss": 7.389138698577881,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 7,
+            "ner_loss": 0.1589655876159668,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 8,
+            "ner_loss": 0.11375713348388672,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 9,
+            "ner_loss": 0.07073871046304703,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 10,
+            "ner_loss": 0.034883052110672,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 11,
+            "ner_loss": 0.009086249396204948,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 12,
+            "ner_loss": 0.02748999372124672,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 13,
+            "ner_loss": 1.1633224487304688,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 14,
+            "ner_loss": 0.7157513499259949,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 15,
+            "ner_loss": 9.565959044266492e-05,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 16,
+            "ner_loss": 0.004858038388192654,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 17,
+            "ner_loss": 0.44975394010543823,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 18,
+            "ner_loss": 8.566208998672664e-05,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 19,
+            "ner_loss": 0.0006010284996591508,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 20,
+            "ner_loss": 0.1759662628173828,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 21,
+            "ner_loss": 0.2502078413963318,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 22,
+            "ner_loss": 3.393256187438965,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 23,
+            "ner_loss": 1.6889853477478027,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 24,
+            "ner_loss": 2.869706630706787,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 25,
+            "ner_loss": 0.08258011192083359,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 26,
+            "ner_loss": 0.0029739132151007652,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 27,
+            "ner_loss": 0.004983145277947187,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 28,
+            "ner_loss": 0.26783931255340576,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 29,
+            "ner_loss": 0.0001529436995042488,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "epoch": 30,
+            "ner_loss": 9.097732800000813e-06,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+We are hiring a Machine Learning Intern with strong Python and SQL skills.
+
+The candidate should understand Machine Learning, Natural Language Processing,
+Named Entity Recognition, data preprocessing, pandas, NumPy, scikit-learn,
+spaCy and FastAPI.
+
+The intern will build REST APIs, process unstructured resume data, perform
+text cleaning, and work with Git and GitHub.
+
+Knowledge of Docker, AWS and PostgreSQL is preferred.
+
+The candidate should possess communication, teamwork and problem-solving skills.

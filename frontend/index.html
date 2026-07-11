@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Upload and analyze PDF or DOCX resumes using NLP and ATS matching."
+    >
+
+    <title>Automated Resume Analyzer</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/styles.css"
+    >
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon">RA</div>
+
+            <div>
+                <h1>Resume Analyzer</h1>
+                <p>AI-powered ATS parser</p>
+            </div>
+        </div>
+
+        <a
+            href="/docs"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="docs-link"
+        >
+            API Docs
+        </a>
+    </header>
+
+    <main class="page-container">
+        <section class="hero-section">
+            <div class="hero-content">
+                <span class="badge">
+                    NLP Resume Intelligence
+                </span>
+
+                <h2>
+                    Parse resumes and calculate
+                    <span>ATS compatibility</span>
+                </h2>
+
+                <p>
+                    Upload a PDF or DOCX resume, extract structured
+                    candidate information, and optionally compare it
+                    against a job description.
+                </p>
+            </div>
+        </section>
+
+        <section class="analyzer-layout">
+            <article class="upload-card">
+                <div class="card-heading">
+                    <div>
+                        <p class="eyebrow">Resume Analysis</p>
+                        <h3>Upload a candidate resume</h3>
+                    </div>
+
+                    <span class="file-limit">
+                        Max 10 MB
+                    </span>
+                </div>
+
+                <div class="mode-selector">
+                    <button
+                        type="button"
+                        id="parse-mode-button"
+                        class="mode-button active"
+                    >
+                        Parse Resume
+                    </button>
+
+                    <button
+                        type="button"
+                        id="match-mode-button"
+                        class="mode-button"
+                    >
+                        ATS Match
+                    </button>
+                </div>
+
+                <form id="resume-form">
+                    <input
+                        type="file"
+                        id="resume-file"
+                        name="file"
+                        accept=".pdf,.docx"
+                        hidden
+                    >
+
+                    <label
+                        for="resume-file"
+                        id="drop-zone"
+                        class="drop-zone"
+                    >
+                        <div class="upload-icon">↑</div>
+
+                        <h4>Drag and drop your resume</h4>
+
+                        <p>
+                            or click to browse your computer
+                        </p>
+
+                        <span>
+                            PDF and DOCX files supported
+                        </span>
+                    </label>
+
+                    <div
+                        id="selected-file"
+                        class="selected-file hidden"
+                    >
+                        <div class="file-info">
+                            <div class="file-type-icon">
+                                DOC
+                            </div>
+
+                            <div>
+                                <strong id="file-name">
+                                    No file selected
+                                </strong>
+
+                                <p id="file-size">
+                                    0 KB
+                                </p>
+                            </div>
+                        </div>
+
+                        <button
+                            type="button"
+                            id="remove-file"
+                            class="remove-button"
+                            aria-label="Remove selected file"
+                        >
+                            ×
+                        </button>
+                    </div>
+
+                    <div
+                        id="job-description-section"
+                        class="job-description-section hidden"
+                    >
+                        <label for="job-description">
+                            Job Description
+                        </label>
+
+                        <textarea
+                            id="job-description"
+                            rows="10"
+                            placeholder="Paste the complete job description here..."
+                        ></textarea>
+
+                        <div class="textarea-footer">
+                            <span>
+                                Add required skills, responsibilities,
+                                qualifications, and preferred tools.
+                            </span>
+
+                            <span id="character-count">
+                                0 characters
+                            </span>
+                        </div>
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="analyze-button"
+                        class="analyze-button"
+                        disabled
+                    >
+                        <span id="button-text">
+                            Analyze Resume
+                        </span>
+
+                        <span
+                            id="button-loader"
+                            class="button-loader hidden"
+                        ></span>
+                    </button>
+                </form>
+
+                <div
+                    id="status-message"
+                    class="status-message hidden"
+                    role="alert"
+                ></div>
+            </article>
+
+            <aside class="features-card">
+                <p class="eyebrow">
+                    Information Extracted
+                </p>
+
+                <h3>
+                    Complete ATS-ready profile
+                </h3>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span>01</span>
+
+                        <div>
+                            <strong>Contact details</strong>
+
+                            <p>
+                                Name, email, phone, LinkedIn,
+                                GitHub, and portfolio.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span>02</span>
+
+                        <div>
+                            <strong>Skills and categories</strong>
+
+                            <p>
+                                Technical tools, frameworks,
+                                programming languages, and soft skills.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span>03</span>
+
+                        <div>
+                            <strong>Career information</strong>
+
+                            <p>
+                                Education, experience,
+                                projects, certifications, and achievements.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span>04</span>
+
+                        <div>
+                            <strong>ATS compatibility</strong>
+
+                            <p>
+                                Score, matched skills, missing skills,
+                                keyword coverage, and recommendations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section
+            id="results-section"
+            class="results-section hidden"
+        >
+            <div class="results-heading">
+                <div>
+                    <p class="eyebrow">
+                        Analysis Complete
+                    </p>
+
+                    <h3>
+                        Parsed Resume Results
+                    </h3>
+                </div>
+
+                <button
+                    type="button"
+                    id="download-json"
+                    class="secondary-button"
+                >
+                    Download JSON
+                </button>
+            </div>
+
+            <section
+                id="ats-section"
+                class="ats-section hidden"
+            >
+                <article class="ats-score-card">
+                    <div class="score-circle">
+                        <span id="ats-score-value">
+                            0
+                        </span>
+
+                        <small>/ 100</small>
+                    </div>
+
+                    <div>
+                        <p class="eyebrow">
+                            ATS Compatibility
+                        </p>
+
+                        <h3 id="ats-recommendation">
+                            Not calculated
+                        </h3>
+
+                        <p id="ats-summary">
+                            Upload a resume and job description
+                            to calculate compatibility.
+                        </p>
+                    </div>
+                </article>
+
+                <div class="score-breakdown-grid">
+                    <article class="score-metric">
+                        <span>Skill Match</span>
+                        <strong id="skill-match-score">
+                            0%
+                        </strong>
+                    </article>
+
+                    <article class="score-metric">
+                        <span>Keyword Match</span>
+                        <strong id="keyword-match-score">
+                            0%
+                        </strong>
+                    </article>
+
+                    <article class="score-metric">
+                        <span>Profile Completeness</span>
+                        <strong id="profile-score">
+                            0%
+                        </strong>
+                    </article>
+                </div>
+
+                <div class="result-grid">
+                    <article class="result-card">
+                        <h4>Matched Skills</h4>
+
+                        <div
+                            id="matched-skills-container"
+                            class="skill-tags"
+                        ></div>
+                    </article>
+
+                    <article class="result-card">
+                        <h4>Missing Skills</h4>
+
+                        <div
+                            id="missing-skills-container"
+                            class="skill-tags missing-tags"
+                        ></div>
+                    </article>
+                </div>
+
+                <div class="result-grid">
+                    <article class="result-card">
+                        <h4>Matched Keywords</h4>
+
+                        <div
+                            id="matched-keywords-container"
+                            class="keyword-list"
+                        ></div>
+                    </article>
+
+                    <article class="result-card">
+                        <h4>Missing Keywords</h4>
+
+                        <div
+                            id="missing-keywords-container"
+                            class="keyword-list"
+                        ></div>
+                    </article>
+                </div>
+            </section>
+
+            <div
+                id="candidate-grid"
+                class="candidate-grid"
+            ></div>
+
+            <div class="result-grid">
+                <article class="result-card">
+                    <h4>Skills</h4>
+
+                    <div
+                        id="skills-container"
+                        class="skill-tags"
+                    ></div>
+                </article>
+
+                <article class="result-card">
+                    <h4>Entities</h4>
+
+                    <div id="entities-container"></div>
+                </article>
+            </div>
+
+            <div class="result-grid">
+                <article class="result-card">
+                    <h4>Education</h4>
+
+                    <div id="education-container"></div>
+                </article>
+
+                <article class="result-card">
+                    <h4>Experience</h4>
+
+                    <div id="experience-container"></div>
+                </article>
+            </div>
+
+            <article class="result-card full-width">
+                <h4>Projects</h4>
+
+                <div
+                    id="projects-container"
+                    class="projects-grid"
+                ></div>
+            </article>
+
+            <article class="result-card full-width">
+                <div class="raw-json-heading">
+                    <h4>Raw JSON Output</h4>
+
+                    <button
+                        type="button"
+                        id="toggle-json"
+                        class="text-button"
+                    >
+                        Show JSON
+                    </button>
+                </div>
+
+                <pre
+                    id="json-output"
+                    class="json-output hidden"
+                ></pre>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Automated Resume Analyzer · Python · FastAPI · spaCy · NLP
+        </p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
